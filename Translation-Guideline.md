@@ -23,3 +23,11 @@ Also available in PDF from: <http://www.ukoln.ac.uk/services/elib/papers/other/p
 
 ***
 [1] ISO 690: Information and documentation -- Guidelines for bibliographic references and citations to information resources. Third edition. Geneva: The International Organization for Standardization, 2010.
+
+## Translation Matrix
+
+|  | `at` | `bysupervisor` | `urlalso` |
+| --- | --- | --- | --- |
+| Czech | v | vedoucí práce | dostupné také z |
+| English | at | supervised by | available also from |
+| Slovak | v | vedúci práce | dostupné tiež z |
