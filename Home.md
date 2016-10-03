@@ -1,3 +1,5 @@
-# Welcome to the biblatex-iso690 wiki!
+# Welcome to the `biblatex-iso690` wiki!
 
-Let's dive deeper into the [Translation Guideline](https://github.com/michal-h21/biblatex-iso690/wiki/Translation-Guideline).
+If you are new to all of the `biblatex` stuff, the first step is to know how to [Compile a document](https://github.com/michal-h21/biblatex-iso690/wiki/Compile-a-document).
+
+If you would like to contribute with your language localization, let's dive deeper into the [Translation Guideline](https://github.com/michal-h21/biblatex-iso690/wiki/Translation-Guideline).
