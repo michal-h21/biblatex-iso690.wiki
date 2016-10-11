@@ -1,3 +1,7 @@
+The page provides a description of the localization keys (basically excerpts directly from the standard) with examples or some usage context which can help to achieve the best possible translation of the respective strings.
+
+## Localization keys
+
 ### The key `at`
 
 > If only a limited number of copies of an item are known to exist, "At:" should be given before the place name, qualified if necessary (see 9.1.1), followed by the name of the repository that holds the cited copy and its call number (or other locator) in the form used by the repository. See also 15.2.6 and 15.7.2. [1]
