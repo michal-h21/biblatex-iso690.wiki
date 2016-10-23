@@ -34,4 +34,5 @@ Also available in PDF from: <http://www.ukoln.ac.uk/services/elib/papers/other/p
 | --- | --- | --- | --- |
 | Czech | v | vedoucí práce | dostupné také z |
 | English | at | supervised by | available also from |
+| German | Standort | betreut von | auch verfügbar unter |
 | Slovak | v | vedúci práce | dostupné tiež z |
