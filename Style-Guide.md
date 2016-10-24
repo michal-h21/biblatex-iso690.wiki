@@ -1,4 +1,4 @@
-This *style guide* provides some minor customizations of the resulting output of the bibliography citation and references based on the fact, that the ISO 690 standard itself does not prescribe any particular style of reference or citation to be strictly used [1].
+This *style guide* provides some minor customizations of the resulting output of the bibliography citation and references based on the fact, that the ISO 690 standard itself does not prescribe any particular style of reference or citation to be strictly used [1]. It's mostly based on the input from the issues reported via [GitHub integrated issue tracking system for this repository](https://github.com/michal-h21/biblatex-iso690/issues).
 
 ## Numbering of references using `iso-numeric` (addressing [#17](https://github.com/michal-h21/biblatex-iso690/issues/17))
 
