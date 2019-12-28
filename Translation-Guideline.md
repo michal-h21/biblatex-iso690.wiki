@@ -32,6 +32,7 @@ Also available in PDF from: <http://www.ukoln.ac.uk/services/elib/papers/other/p
 
 |  | `at` | `bysupervisor` | `urlalso` |
 | --- | --- | --- | --- |
+| Bulgarian | в | ръководен от | също достъпен на |
 | Czech | v | vedoucí práce | dostupné také z |
 | English | at | supervised by | available also from |
 | German | Standort | betreut von | auch verfügbar unter |
