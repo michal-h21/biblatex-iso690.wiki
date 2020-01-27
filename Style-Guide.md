@@ -10,7 +10,7 @@ To have `[1]` instead of `1.`, just add the following line to the preamble
 
 Default format for the surnames (or last names, family names) is UPPERCASE. To have small caps instead, add the following line to the preamble
 ```tex
-\let\lastnameformat=\textsc
+\let\familynameformat=\textsc
 ```
 
 ***
