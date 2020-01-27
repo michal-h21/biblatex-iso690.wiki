@@ -15,12 +15,22 @@ Default format for the surnames (or last names, family names) is UPPERCASE. To h
 
 ## Multi names delimiter (addressing [#10](https://github.com/michal-h21/biblatex-iso690/issues/10))
 
-To change a delimiter printed between multiple names, you can add this line to the preamble
+To change a delimiter printed between multiple names, you can add e.g. this line to the preamble
 
 ```latex
 \DeclareDelimFormat{multinamedelim}{\addcomma\space}
 ```
 to change default semicolon (`;`) to comma (`,`).
+
+## Final name delimiter (addressing [#10](https://github.com/michal-h21/biblatex-iso690/issues/10))
+
+To change a delimiter printed before the last name in a name list, you can add e.g. these lines to the preamble
+```latex
+\DeclareDelimFormat{finalnamedelim}{%
+  \ifnumgreater{\value{liststop}}{2}{\finalandcomma}{}%
+  \addspace\bibstring{and}\space}
+```
+to change default semicolon (`;`, aliased to `multinamedelim`) to localisation string `and`.
 
 ## Breaking URLs at the end of line (addressing [#10](https://github.com/michal-h21/biblatex-iso690/issues/10))
 
