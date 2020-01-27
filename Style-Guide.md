@@ -13,6 +13,15 @@ Default format for the surnames (or last names, family names) is UPPERCASE. To h
 \let\familynameformat=\textsc
 ```
 
+## Multi names delimiter (addressing [#10](https://github.com/michal-h21/biblatex-iso690/issues/10))
+
+To change a delimiter printed between multiple names, you can add this line to the preamble
+
+```latex
+\DeclareDelimFormat{multinamedelim}{\addcomma\space}
+```
+to change default semicolon (`;`) to comma (`,`).
+
 ## Breaking URLs at the end of line (addressing [#10](https://github.com/michal-h21/biblatex-iso690/issues/10))
 
 The standard says
