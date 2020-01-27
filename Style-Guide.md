@@ -13,6 +13,19 @@ Default format for the surnames (or last names, family names) is UPPERCASE. To h
 \let\familynameformat=\textsc
 ```
 
+## Breaking URLs at the end of line (addressing [#10](https://github.com/michal-h21/biblatex-iso690/issues/10))
+
+The standard says
+
+> If the location information [meaning URI, URL, etc.] needs to be broken at the end of a line, the break should be made after a single or double solidus, but made before other punctuation marks.
+
+However, this requirement is usually against typographical rules, so the style doesn't force this, and the default URL setup of `biblatex` is used. Sometimes there might happen that URL contains a very long text string that causes line overflow. In this case, you can use `\biburllcpenalty`, `\biburlucpenalty` and the family counters to adjust this behaviour. E.g., add the following lines to the preamble
+
+```latex
+\setcounter{biburllcpenalty}{7000}
+\setcounter{biburlucpenalty}{8000}
+```
+
 ***
 
 [1] ISO 690: Information and documentation -- Guidelines for bibliographic references and citations to information resources. Third edition. Geneva: The International Organization for Standardization, 2010.
