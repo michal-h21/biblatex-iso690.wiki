@@ -44,6 +44,7 @@ However, this requirement is usually against typographical rules, so the style d
 \setcounter{biburllcpenalty}{7000}
 \setcounter{biburlucpenalty}{8000}
 ```
+Might want to see also https://tex.stackexchange.com/questions/134191/line-breaks-of-long-urls-in-biblatex-bibliography/134281.
 
 ***
 
