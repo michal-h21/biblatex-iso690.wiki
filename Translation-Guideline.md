@@ -25,16 +25,28 @@ cited, and should be preceded by the words “also available” or an appropriat
 EXAMPLE:  
 Also available in PDF from: <http://www.ukoln.ac.uk/services/elib/papers/other/pinfield-elib/elibreport.pdf>
 
+### The key `director` / `bydirector`
+
+The term `director` meaning film director as a person, and `bydirector` meaning the expression that a film is directed by someone.
+
+### The key `inventor` / `byinventor`
+
+The term `inventor` meaning patent inventor as a person, and `inventor` meaning the expression that a patent is invented by someone.
+
+### The key `online`
+
+The term `online` meaning an online resource (a work is available online), used in the `howpublished` field, typeset in square brackets.
+
 ***
 [1] ISO 690: Information and documentation -- Guidelines for bibliographic references and citations to information resources. Third edition. Geneva: The International Organization for Standardization, 2010.
 
 ## Translation Matrix
 
-|  | `at` | `bysupervisor` | `urlalso` |
-| --- | --- | --- | --- |
-| Bulgarian | в | ръководен от | също достъпен на |
-| Czech | v | vedoucí práce | dostupné také z |
-| English | at | supervised by | available also from |
-| German | Standort | betreut von | auch verfügbar unter |
-| Polish | w | promotor | dostępne także z |
-| Slovak | v | vedúci práce | dostupné tiež z |
+|  | `at` | `bysupervisor` | `urlalso` | `director` | `bydirector` | `inventor` | `byinventor` | `online` |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bulgarian | в | ръководен от | също достъпен на | | | | | |
+| Czech | v | vedoucí práce | dostupné také z | režisér | režie | vynálezce | vynálezce: | online |
+| English | at | supervised by | available also from | director | directed by | inventor | invented by | online |
+| German | Standort | betreut von | auch verfügbar unter | | | | | |
+| Polish | w | promotor | dostępne także z | | | | | |
+| Slovak | v | vedúci práce | dostupné tiež z | režisér | réžia | vynálezca | vynálezca: | online |
