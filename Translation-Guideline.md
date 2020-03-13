@@ -37,16 +37,21 @@ The term `inventor` meaning patent inventor as a person, and `inventor` meaning 
 
 The term `online` meaning an online resource (a work is available online), used in the `howpublished` field, typeset in square brackets.
 
+### The key `film`
+
+The term `film` meaning movie or motion picture as a medium designation for `@movie` entry type, used in the `howpublished` field, typeset in square brackets.
+
 ***
 [1] ISO 690: Information and documentation -- Guidelines for bibliographic references and citations to information resources. Third edition. Geneva: The International Organization for Standardization, 2010.
 
 ## Translation Matrix
 
-|  | `at` | `bysupervisor` | `urlalso` | `director` | `bydirector` | `inventor` | `byinventor` | `online` |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bulgarian | в | ръководен от | също достъпен на | | | | | |
-| Czech | v | vedoucí práce | dostupné také z | režisér | režie | vynálezce | vynálezce: | online |
-| English | at | supervised by | available also from | director | directed by | inventor | invented by | online |
-| German | Standort | betreut von | auch verfügbar unter | | | | | |
-| Polish | w | promotor | dostępne także z | | | | | |
-| Slovak | v | vedúci práce | dostupné tiež z | režisér | réžia | vynálezca | vynálezca: | online |
+|  | `at` | `bysupervisor` | `urlalso` | `director` | `bydirector` | `inventor` | `byinventor` | `online` | `film` |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bulgarian | в | ръководен от | също достъпен на | режисьор | режисиран от | изобретател | изобретен от | онлайн | филм |
+| Czech | v | vedoucí práce | dostupné také z | režisér | režie | vynálezce | vynálezce: | online | film |
+| English | at | supervised by | available also from | director | directed by | inventor | invented by | online | film |
+| French | à | supervisé par | aussi disponible à l'adresse | réalisateur | réalisé par | inventeur | inventé par | en ligne | film |
+| German | Standort | betreut von | auch verfügbar unter | | | | | | |
+| Polish | w | promotor | dostępne także z | | | | | | |
+| Slovak | v | vedúci práce | dostupné tiež z | režisér | réžia | vynálezca | vynálezca: | online | film |
