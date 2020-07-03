@@ -52,6 +52,6 @@ The term `film` meaning movie or motion picture as a medium designation for `@mo
 | Czech | v | vedoucí práce | dostupné také z | režisér | režie | vynálezce | vynálezce: | online | film |
 | English | at | supervised by | available also from | director | directed by | inventor | invented by | online | film |
 | French | à | supervisé par | aussi disponible à l'adresse | réalisateur | réalisé par | inventeur | inventé par | en ligne | film |
-| German | Standort | betreut von | auch verfügbar unter | | | | | | |
+| German | Standort | betreut von | auch verfügbar unter | Regisseur | Regie | Erfinder | erfunden von | online | Film |
 | Polish | w | promotor | dostępne także z | | | | | | |
 | Slovak | v | vedúci práce | dostupné tiež z | režisér | réžia | vynálezca | vynálezca: | online | film |
