@@ -32,6 +32,25 @@ To change a delimiter printed before the last name in a name list, you can add e
 ```
 to change default semicolon (`;`, aliased to `multinamedelim`) to localisation string `and`.
 
+## Print names in the form recommended by the Czech interpretation of ISO 690
+
+Some Czech institutions require lists of author to be in the following form: 
+
+> BENDL, Stanislav, Jaroslava HANUŠOVÁ a Marie LINKOVÁ.
+
+The norm itself doesn't require this form, however if you are forced to use it, it can be achieved using:
+
+```latex
+\DeclareDelimFormat{multinamedelim}{\addcomma\space}
+
+\DeclareDelimFormat{finalnamedelim}{%
+  \ifnumgreater{\value{liststop}}{2}{\finalandcomma}{}%
+  \addspace\bibstring{and}\space}
+
+\DeclareNameAlias{author}{family-given/given-family}
+```
+
+
 ## Breaking URLs at the end of line (addressing [#10](https://github.com/michal-h21/biblatex-iso690/issues/10))
 
 The standard says
