@@ -69,7 +69,7 @@ Publ.: 1967-03-08
 | Czech | v | vedoucí práce | dostupné také z | režisér | režie | vynálezce | vynálezce: | online | film | přihláška | publikováno |
 | English | at | supervised by | available also from | director | directed by | inventor | invented by | online | film | application | publication |
 | French | à | supervisé par | aussi disponible à l'adresse | réalisateur | réalisé par | inventeur | inventé par | en ligne | film | | |
-| German | Standort | betreut von | auch verfügbar unter | Regisseur | Regie | Erfinder | erfunden von | online | Film | Anmeldung | |
+| German | Standort | betreut von | auch verfügbar unter | Regisseur | Regie | Erfinder | erfunden von | online | Film | Anmeldung | Veröffentlichungstag |
 | Polish | w | promotor | dostępne także z | | | | | | | | |
 | Slovak | v | vedúci práce | dostupné tiež z | režisér | réžia | vynálezca | vynálezca: | online | film | prihláška | publikované |
 | Spanish | en | supervisado por | disponible también desde | director | dirigido por | inventor | inventado por | online | film | | |
