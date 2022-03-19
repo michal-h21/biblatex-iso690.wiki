@@ -51,18 +51,25 @@ preceded by “Appl:” may be given as additional information between the title
 EXAMPLE:  
 Appl.: 1963-06-10
 
+### The key `publication`
+
+The term `publication` meaning publication date for the `@patent` entry type, used as a prefix for `date` field. See also https://github.com/michal-h21/biblatex-iso690/pull/99#issuecomment-1068804185.
+
+EXAMPLE:  
+Publ.: 1967-03-08
+
 ***
 [1] ISO 690: Information and documentation -- Guidelines for bibliographic references and citations to information resources. Third edition. Geneva: The International Organization for Standardization, 2010.
 
 ## Translation Matrix
 
-|  | `at` | `bysupervisor` | `urlalso` | `director` | `bydirector` | `inventor` | `byinventor` | `online` | `film` | `application` |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bulgarian | в | ръководен от | също достъпен на | режисьор | режисиран от | изобретател | изобретен от | онлайн | филм | |
-| Czech | v | vedoucí práce | dostupné také z | režisér | režie | vynálezce | vynálezce: | online | film | přihláška |
-| English | at | supervised by | available also from | director | directed by | inventor | invented by | online | film | application |
-| French | à | supervisé par | aussi disponible à l'adresse | réalisateur | réalisé par | inventeur | inventé par | en ligne | film | |
-| German | Standort | betreut von | auch verfügbar unter | Regisseur | Regie | Erfinder | erfunden von | online | Film | Anmeldung |
-| Polish | w | promotor | dostępne także z | | | | | | | |
-| Slovak | v | vedúci práce | dostupné tiež z | režisér | réžia | vynálezca | vynálezca: | online | film | prihláška |
-| Spanish | en | supervisado por | disponible también desde | director | dirigido por | inventor | inventado por | online | film | |
+|  | `at` | `bysupervisor` | `urlalso` | `director` | `bydirector` | `inventor` | `byinventor` | `online` | `film` | `application` | `publication` |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bulgarian | в | ръководен от | също достъпен на | режисьор | режисиран от | изобретател | изобретен от | онлайн | филм | | |
+| Czech | v | vedoucí práce | dostupné také z | režisér | režie | vynálezce | vynálezce: | online | film | přihláška | publikováno |
+| English | at | supervised by | available also from | director | directed by | inventor | invented by | online | film | application | publication |
+| French | à | supervisé par | aussi disponible à l'adresse | réalisateur | réalisé par | inventeur | inventé par | en ligne | film | | |
+| German | Standort | betreut von | auch verfügbar unter | Regisseur | Regie | Erfinder | erfunden von | online | Film | Anmeldung | |
+| Polish | w | promotor | dostępne także z | | | | | | | | |
+| Slovak | v | vedúci práce | dostupné tiež z | režisér | réžia | vynálezca | vynálezca: | online | film | prihláška | publikované |
+| Spanish | en | supervisado por | disponible también desde | director | dirigido por | inventor | inventado por | online | film | | |
