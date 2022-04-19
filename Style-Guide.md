@@ -38,7 +38,8 @@ Some Czech institutions require lists of author to be in the following form:
 
 > BENDL, Stanislav, Jaroslava HANUŠOVÁ a Marie LINKOVÁ.
 
-The norm itself doesn't require this form, however if you are forced to use it, it can be achieved using:
+The norm itself doesn't require this form, however if you are forced to use it, it can be achieved using either
+by the `givennamesfirst` option passed to BibLaTeX, or by the following code:
 
 ```latex
 \DeclareDelimFormat{multinamedelim}{\addcomma\space}
